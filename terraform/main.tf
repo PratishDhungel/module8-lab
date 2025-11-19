@@ -15,8 +15,8 @@ resource "docker_image" "flask" {
 }
 
 resource "docker_container" "flask" {
-  name  = "flask_app"
-  image = docker_image.flask.latest
+  name  = "flask_app_tf"
+  image = docker_image.flask.image_id
 
   ports {
     internal = 5000
